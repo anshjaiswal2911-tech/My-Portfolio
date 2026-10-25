@@ -10,6 +10,7 @@ export default function OverlayMenu({ isOpen, onClose }) {
   const menuItems = [
     "Home",
     "About",
+    "LeetCode",
     "Skills",
     "Projects",
     "Experience",

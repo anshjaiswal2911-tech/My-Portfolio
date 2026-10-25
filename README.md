@@ -7,6 +7,7 @@
   [![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-seven-murex-99.vercel.app/)
   [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anshjaiswal2911-tech)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ansh-jaiswal-4bb5243a2/)
+  [![LeetCode](https://img.shields.io/badge/LeetCode-88_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/anshjaiswal2911/)
   [![X / Twitter](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AnshJaiswa62344)
 
   ---
@@ -80,6 +81,7 @@ my-project/
 │   ├── sections/                 # Main Single-Page Application Sections
 │   │   ├── home.jsx              # Hero Section & Action CTAs
 │   │   ├── about.jsx             # Bio, Metrics, Education & Experience
+│   │   ├── leetcode.jsx          # LeetCode DSA Metrics & Terminal Showcase
 │   │   ├── skills.jsx            # Infinite Directional Skills Marquee
 │   │   ├── project.jsx           # Sticky Stacked Project Showcase
 │   │   ├── experience.jsx        # Interactive Milestone Timeline

@@ -4,6 +4,7 @@
 **Discipline:** Product Design, UX/UI Architecture & Full-Stack Engineering  
 **Live Portfolio:** [my-portfolio-seven-murex-99.vercel.app](https://my-portfolio-seven-murex-99.vercel.app/)  
 **GitHub:** [github.com/anshjaiswal2911-tech/My-Portfolio](https://github.com/anshjaiswal2911-tech/My-Portfolio)  
+**LeetCode:** [leetcode.com/u/anshjaiswal2911](https://leetcode.com/u/anshjaiswal2911/)  
 **Publication Date:** October 2026  
 
 ---

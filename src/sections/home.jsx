@@ -5,6 +5,7 @@ import {
   FaLinkedinIn,
   FaGithub,
 } from "react-icons/fa6";
+import { SiLeetcode } from "react-icons/si";
 
 import ParticlesBackground from "../components/particlebackground";
 import avator from "../assets/avator.webp";
@@ -544,6 +545,43 @@ export default function Home() {
                 "
               >
                 <FaGithub />
+              </motion.a>
+
+              {/* LEETCODE */}
+
+              <motion.a
+                href="https://leetcode.com/u/anshjaiswal2911/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LeetCode"
+                whileHover={{
+                  scale: 1.18,
+                  y: -3,
+                }}
+                whileTap={{
+                  scale: 0.9,
+                }}
+                className="
+                  w-11
+                  h-11
+                  flex
+                  items-center
+                  justify-center
+                  rounded-full
+                  border
+                  border-white/10
+                  bg-white/5
+                  text-white
+                  text-xl
+                  hover:text-[#FFA116]
+                  hover:border-[#FFA116]/50
+                  hover:bg-[#FFA116]/10
+                  hover:shadow-[0_0_25px_rgba(255,161,22,0.6)]
+                  transition-all
+                  duration-300
+                "
+              >
+                <SiLeetcode />
               </motion.a>
 
             </motion.div>

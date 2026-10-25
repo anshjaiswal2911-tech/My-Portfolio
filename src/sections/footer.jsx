@@ -4,6 +4,7 @@
 import { motion } from "framer-motion";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
+import { SiLeetcode } from "react-icons/si";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -60,6 +61,15 @@ export default function Footer() {
             aria-label="GitHub"
           >
             <FaGithub />
+          </a>
+          <a
+            href="https://leetcode.com/u/anshjaiswal2911/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="p-2 hover:text-[#FFA116] transition-colors duration-200 hover:scale-110 active:scale-95 transform"
+            aria-label="LeetCode"
+          >
+            <SiLeetcode />
           </a>
         </motion.div>
 

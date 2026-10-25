@@ -230,14 +230,15 @@ export default function About() {
                 </p>
               </div>
 
-              {/* FOCUS CARD */}
+              {/* FOCUS / LEETCODE CARD */}
 
-              <div
+              <a
+                href="#leetcode"
                 className="
                   rounded-xl
                   border
-                  border-white/10
-                  bg-white/[0.03]
+                  border-amber-500/20
+                  bg-amber-500/[0.04]
                   px-4
                   sm:px-5
                   py-4
@@ -246,18 +247,22 @@ export default function About() {
                   backdrop-blur-sm
                   transition-all
                   duration-300
-                  hover:border-cyan-400/40
-                  hover:bg-white/[0.05]
+                  hover:border-amber-400/60
+                  hover:bg-amber-500/[0.08]
+                  hover:scale-105
+                  block
+                  group
                 "
               >
-                <p className="text-xs sm:text-sm text-gray-400">
-                  Focus
+                <p className="text-xs sm:text-sm text-amber-400 font-medium flex items-center justify-center gap-1">
+                  <span>DSA & Problem Solving</span>
+                  <span className="text-[10px] font-mono opacity-80">↗</span>
                 </p>
 
-                <p className="mt-1 font-bold text-sm sm:text-base text-white">
-                  DSA & Software Dev
+                <p className="mt-1 font-bold text-sm sm:text-base text-white group-hover:text-amber-300 transition-colors">
+                  LeetCode (88+ Solved)
                 </p>
-              </div>
+              </a>
 
             </div>
 

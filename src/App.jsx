@@ -5,6 +5,7 @@ import CustomCursor from "./components/CustomUser";
 import IntroAnimation from "./components/introanimation";
 
 import About from "./sections/about";
+import LeetCode from "./sections/leetcode";
 import Contact from "./sections/contact";
 import Experience from "./sections/experience";
 import Footer from "./sections/footer";
@@ -39,6 +40,7 @@ export default function App() {
 
         <Home />
         <About />
+        <LeetCode />
         <Skills />
         <Projects />
         <Experience />
