@@ -335,7 +335,7 @@ export default function CustomCursor() {
         }}
       />
 
-      {/* Outer Orbital Reticle */}
+      {/* Outer Orbital Circle */}
       <div
         ref={reticleRef}
         aria-hidden="true"
@@ -343,20 +343,14 @@ export default function CustomCursor() {
         data-pressed="false"
         className="group pointer-events-none fixed top-0 left-0 z-[9998] opacity-0 transition-opacity duration-200"
       >
-        <div className="relative w-9 h-9 transition-[width,height,transform] duration-200 ease-out group-data-[mode=interactive]:w-13 group-data-[mode=interactive]:h-13 group-data-[pressed=true]:scale-75">
-          {/* Rotating Cosmic Gradient Ring */}
+        <div className="relative w-9 h-9 transition-[width,height,transform] duration-200 ease-out group-data-[mode=interactive]:w-12 group-data-[mode=interactive]:h-12 group-data-[pressed=true]:scale-75">
+          {/* Rotating Cosmic Circle Ring */}
           <div
-            className="cursor-orbit-spin absolute inset-0 rounded-full border border-dashed border-cyan-400/50 group-data-[mode=interactive]:border-pink-400/80 transition-colors duration-200"
+            className="cursor-orbit-spin absolute inset-0 rounded-full border border-dashed border-cyan-400/60 group-data-[mode=interactive]:border-pink-400/90 transition-colors duration-200"
             style={{
-              boxShadow: "0 0 14px rgba(34, 211, 238, 0.18)",
+              boxShadow: "0 0 14px rgba(34, 211, 238, 0.2)",
             }}
           />
-
-          {/* 4 Precision Corner Brackets */}
-          <span className="absolute -top-0.5 -left-0.5 w-2 h-2 border-t-2 border-l-2 border-cyan-300 rounded-tl-[2px] transition-all duration-200 group-data-[mode=interactive]:border-pink-400 group-data-[mode=interactive]:scale-110" />
-          <span className="absolute -top-0.5 -right-0.5 w-2 h-2 border-t-2 border-r-2 border-cyan-300 rounded-tr-[2px] transition-all duration-200 group-data-[mode=interactive]:border-pink-400 group-data-[mode=interactive]:scale-110" />
-          <span className="absolute -bottom-0.5 -left-0.5 w-2 h-2 border-b-2 border-l-2 border-cyan-300 rounded-bl-[2px] transition-all duration-200 group-data-[mode=interactive]:border-pink-400 group-data-[mode=interactive]:scale-110" />
-          <span className="absolute -bottom-0.5 -right-0.5 w-2 h-2 border-b-2 border-r-2 border-cyan-300 rounded-br-[2px] transition-all duration-200 group-data-[mode=interactive]:border-pink-400 group-data-[mode=interactive]:scale-110" />
         </div>
       </div>
 
@@ -369,10 +363,10 @@ export default function CustomCursor() {
         className="group pointer-events-none fixed top-0 left-0 z-[9999] opacity-0 transition-opacity duration-150"
       >
         <div
-          className="transition-[width,height,border-radius,transform,background-color,box-shadow] duration-150
+          className="transition-[width,height,transform,background-color,box-shadow] duration-150
             w-2 h-2 rounded-full bg-white shadow-[0_0_12px_rgba(34,211,238,0.95),0_0_24px_rgba(34,211,238,0.5)]
-            group-data-[mode=interactive]:w-2.5 group-data-[mode=interactive]:h-2.5 group-data-[mode=interactive]:rounded-[2px] group-data-[mode=interactive]:rotate-45 group-data-[mode=interactive]:bg-cyan-300 group-data-[mode=interactive]:shadow-[0_0_16px_rgba(236,72,153,0.9)]
-            group-data-[mode=text]:w-0.5 group-data-[mode=text]:h-5 group-data-[mode=text]:rounded-full group-data-[mode=text]:bg-cyan-300 group-data-[mode=text]:shadow-[0_0_10px_rgba(34,211,238,0.9)]
+            group-data-[mode=interactive]:w-2.5 group-data-[mode=interactive]:h-2.5 group-data-[mode=interactive]:bg-cyan-300 group-data-[mode=interactive]:shadow-[0_0_16px_rgba(236,72,153,0.9)]
+            group-data-[mode=text]:w-0.5 group-data-[mode=text]:h-5 group-data-[mode=text]:bg-cyan-300 group-data-[mode=text]:shadow-[0_0_10px_rgba(34,211,238,0.9)]
             group-data-[pressed=true]:scale-75"
         />
       </div>
