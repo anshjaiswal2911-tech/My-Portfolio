@@ -11,9 +11,9 @@ import ParticlesBackground from "../components/particlebackground";
 import avator from "../assets/avator.webp";
 
 const roles = [
-  "Web Developer",
-  "Software Developer",
-  "Frontend Developer",
+  "Full-Stack Builder",
+  "AI / ML Learner",
+  "Software Engineer",
 ];
 
 export default function Home() {
@@ -316,9 +316,9 @@ export default function Home() {
                 duration: 0.8,
               }}
             >
-              I turn complex ideas into seamless, high-impact web
-              experiences — building modern, scalable, and
-              lightning-fast applications that make a difference.
+              Full-Stack Builder & AI/ML Learner — connecting data,
+              models, APIs, and interfaces into usable, production-oriented
+              software.
             </motion.p>
 
             {/* ================= BUTTONS ================= */}

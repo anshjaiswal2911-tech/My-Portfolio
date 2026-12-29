@@ -12,14 +12,14 @@ const experiences = [
   {
     id: 1,
     role: "Full Stack Development Intern",
-    company: "YR NOVATECH",
+    company: "CodeAlpha",
     type: "Internship",
     location: "Remote",
-    period: "Sep 2026 - Present",
+    period: "Completed Oct 2026",
     position: "top",
     description:
-      "Building scalable full-stack web applications, RESTful APIs, and responsive UI architectures with seamless backend integration.",
-    skills: ["React.js", "Node.js", "Full Stack", "REST APIs", "Tailwind CSS"],
+      "Built and shipped three full-stack apps (E-Commerce, Social Media, Project Management) with JWT auth, bcrypt, RBAC, and Kanban workflows.",
+    skills: ["React", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
     // Thresholds for scroll progress [start, end]
     threshold: [0.08, 0.22],
     dotThreshold: [0.06, 0.16],

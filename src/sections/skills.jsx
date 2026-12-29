@@ -16,10 +16,22 @@ import {
 
 import {
   SiCplusplus,
+  SiExpress,
+  SiFastapi,
+  SiFramer,
+  SiGooglegemini,
   SiMongodb,
-  SiTailwindcss,
-  SiVercel,
   SiMysql,
+  SiNextdotjs,
+  SiNumpy,
+  SiPandas,
+  SiPostgresql,
+  SiScikitlearn,
+  SiSupabase,
+  SiTailwindcss,
+  SiTensorflow,
+  SiTypescript,
+  SiVercel,
 } from "react-icons/si";
 
 
@@ -28,74 +40,35 @@ import {
 // =====================================================
 
 const skills = [
-  {
-    name: "Java",
-    icon: <FaJava />,
-  },
-  {
-    name: "C++",
-    icon: <SiCplusplus />,
-  },
-  {
-    name: "Python",
-    icon: <FaPython />,
-  },
-  {
-    name: "JavaScript",
-    icon: <FaJs />,
-  },
-  {
-    name: "HTML",
-    icon: <FaHtml5 />,
-  },
-  {
-    name: "CSS",
-    icon: <FaCss3Alt />,
-  },
-  {
-    name: "React",
-    icon: <FaReact />,
-  },
-  {
-    name: "Node.js",
-    icon: <FaNodeJs />,
-  },
-  {
-    name: "MongoDB",
-    icon: <SiMongodb />,
-  },
-  {
-    name: "Tailwind CSS",
-    icon: <SiTailwindcss />,
-  },
-  {
-    name: "Git",
-    icon: <FaGitAlt />,
-  },
-  {
-    name: "GitHub",
-    icon: <FaGithub />,
-  },
-  {
-    name: "Docker",
-    icon: <FaDocker />,
-  },
-  {
-    name: "Figma",
-    icon: <FaFigma />,
-  },
-  {
-    name: "MySQL",
-    icon: <SiMysql />,
-  },
-  {
-    name: "Canva",
-    icon: <FaPalette />,
-  },
-  {
-    name: "Vercel",
-    icon: <SiVercel />,
-  },
+  { name: "Python", icon: <FaPython /> },
+  { name: "TypeScript", icon: <SiTypescript /> },
+  { name: "Java", icon: <FaJava /> },
+  { name: "JavaScript", icon: <FaJs /> },
+  { name: "React", icon: <FaReact /> },
+  { name: "Next.js", icon: <SiNextdotjs /> },
+  { name: "FastAPI", icon: <SiFastapi /> },
+  { name: "Node.js", icon: <FaNodeJs /> },
+  { name: "Express.js", icon: <SiExpress /> },
+  { name: "scikit-learn", icon: <SiScikitlearn /> },
+  { name: "Pandas", icon: <SiPandas /> },
+  { name: "NumPy", icon: <SiNumpy /> },
+  { name: "TensorFlow", icon: <SiTensorflow /> },
+  { name: "Gemini AI", icon: <SiGooglegemini /> },
+  { name: "PostgreSQL", icon: <SiPostgresql /> },
+  { name: "Supabase", icon: <SiSupabase /> },
+  { name: "MongoDB", icon: <SiMongodb /> },
+  { name: "Tailwind CSS", icon: <SiTailwindcss /> },
+  { name: "Framer Motion", icon: <SiFramer /> },
+  { name: "Docker", icon: <FaDocker /> },
+  { name: "Git", icon: <FaGitAlt /> },
+  { name: "GitHub", icon: <FaGithub /> },
+  { name: "MySQL", icon: <SiMysql /> },
+  { name: "C++", icon: <SiCplusplus /> },
+  { name: "HTML5", icon: <FaHtml5 /> },
+  { name: "CSS3", icon: <FaCss3Alt /> },
+  { name: "Figma", icon: <FaFigma /> },
+  { name: "Vercel", icon: <SiVercel /> },
+  { name: "Canva", icon: <FaPalette /> },
 ];
 
 
@@ -218,7 +191,7 @@ export default function Skills() {
         </h2>
 
         <p>
-          Modern Applications | Modern Technologies
+          Full-Stack Systems | AI / ML | Java DSA
         </p>
 
       </div>

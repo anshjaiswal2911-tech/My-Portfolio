@@ -1,8 +1,10 @@
-import React from "react";
 import { motion } from "framer-motion";
 import avatar from "../assets/P.webp";
+import { useLeetCodeStats } from "../hooks/useLeetCodeStats";
 
 export default function About() {
+  const { data: leetcodeData } = useLeetCodeStats();
+
   return (
     <section
       id="about"
@@ -121,7 +123,7 @@ export default function About() {
             {/* ROLE */}
 
             <h3 className="mb-4 sm:mb-5 text-lg sm:text-xl font-semibold md:text-2xl text-gray-200">
-              Full Stack Developer
+              Full-Stack Builder · AI / ML Learner
             </h3>
 
             {/* DESCRIPTION */}
@@ -136,10 +138,10 @@ export default function About() {
                 md:text-lg
               "
             >
-              I'm a Computer Engineering student and aspiring Software
-              Engineer passionate about building modern web applications,
-              solving problems with code, and turning ideas into
-              real-world products.
+              Building full-stack systems and learning how machines learn.
+              I'm a B.Tech Computer Engineering student in Mumbai focused on
+              connecting data, ML models, APIs, and clean interfaces into
+              usable software.
             </p>
 
             <p
@@ -153,9 +155,9 @@ export default function About() {
                 md:text-lg
               "
             >
-              I enjoy working with Java, JavaScript, React, and modern
-              web technologies while continuously improving my development
-              and problem-solving skills.
+              Hands-on with TypeScript, React, Node.js, FastAPI,
+              PostgreSQL/Supabase, Python ML workflows (scikit-learn, Pandas,
+              NumPy, TensorFlow), and Java DSA.
             </p>
 
             {/* ================= INFO CARDS ================= */}
@@ -197,7 +199,7 @@ export default function About() {
                 </p>
 
                 <p className="mt-1 font-bold text-sm sm:text-base text-white">
-                  Full Stack Intern
+                  Dual Software Intern
                 </p>
               </div>
 
@@ -222,11 +224,11 @@ export default function About() {
                 "
               >
                 <p className="text-xs sm:text-sm text-gray-400">
-                  Speciality
+                  Focus
                 </p>
 
                 <p className="mt-1 font-bold text-sm sm:text-base text-white">
-                  Web Development
+                  Full-Stack & AI/ML
                 </p>
               </div>
 
@@ -234,6 +236,7 @@ export default function About() {
 
               <a
                 href="#leetcode"
+                data-cursor="DSA"
                 className="
                   rounded-xl
                   border
@@ -260,7 +263,7 @@ export default function About() {
                 </p>
 
                 <p className="mt-1 font-bold text-sm sm:text-base text-white group-hover:text-amber-300 transition-colors">
-                  LeetCode (88+ Solved)
+                  LeetCode ({leetcodeData.totalSolved} Solved)
                 </p>
               </a>
 
@@ -365,12 +368,12 @@ export default function About() {
               md:text-lg
             "
           >
-            I'm a B.Tech Computer Engineering student at{" "}
+            I'm pursuing B.Tech in Computer Engineering at{" "}
             <span className="font-semibold text-white">
-              Shree L. R. Tiwari College of Engineering
+              Shree L. R. Tiwari College of Engineering (2025 – 2029)
             </span>
-            , focused on software development, web technologies,
-            and Data Structures & Algorithms.
+            , combining full-stack engineering with applied AI/ML and
+            Data Structures & Algorithms in Java.
           </p>
 
           {/* PARAGRAPH 2 */}
@@ -385,10 +388,13 @@ export default function About() {
               md:text-lg
             "
           >
-            I enjoy building practical projects, participating in
-            hackathons, and exploring new technologies through
-            hands-on development. My goal is to keep learning,
-            build useful products, and grow as a software engineer.
+            I've shipped production apps across dual internships, reached{" "}
+            <span className="font-semibold text-white">2× Hackathon Finals</span>,
+            and contributed to open source in{" "}
+            <span className="font-semibold text-white">
+              GirlScript Summer of Code (GSSoC) 2026
+            </span>
+            .
           </p>
 
           {/* PARAGRAPH 3 */}
@@ -403,17 +409,19 @@ export default function About() {
               md:text-lg
             "
           >
-            Alongside development, I'm involved in the student
-            developer community as a{" "}
+            Active in student tech communities as a{" "}
             <span className="font-semibold text-white">
-              Microsoft Associate Ambassador
-            </span>{" "}
-            and{" "}
+              Microsoft Associate Learn Student Ambassador
+            </span>
+            ,{" "}
             <span className="font-semibold text-white">
               GeeksforGeeks Campus Mantri
             </span>
-            . I also actively participate in hackathons and
-            community-driven technology initiatives.
+            , and{" "}
+            <span className="font-semibold text-white">
+              E-Cell IIT Bombay Campus Ambassador
+            </span>
+            .
           </p>
 
         </motion.div>

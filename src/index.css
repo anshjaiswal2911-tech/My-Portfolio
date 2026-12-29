@@ -20,7 +20,10 @@ body,
 }
 
 body {
-  font-family: "Poppins", sans-serif;
+  font-family: "DynaPuff", system-ui;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
   touch-action: pan-y;
 }
 
@@ -29,11 +32,40 @@ input, select, textarea, button, a {
 }
 
 h1, h2, h3 {
-  font-family: "Roboto", sans-serif;
+  font-family: "DynaPuff", system-ui;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+.dynapuff {
+  font-family: "DynaPuff", system-ui;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
 }
 
 @layer utilities {
   .gradient {
     background: linear-gradient(-45deg, #302b63, #00bf8f, #1cd8d2);
   }
+}
+
+/* Hide OS cursor only when the custom precision cursor is active */
+html.has-custom-cursor,
+html.has-custom-cursor * {
+  cursor: none !important;
+}
+
+@keyframes cursor-orbit-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.cursor-orbit-spin {
+  animation: cursor-orbit-spin 8s linear infinite;
 }
