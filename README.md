@@ -2,18 +2,18 @@
 
   # 🌌 Ansh Jaiswal — Developer Portfolio
 
-  **Modern • High-Performance • Interactive 3D Cosmic Experience**
+  **Full-Stack Builder • AI / ML Learner • Interactive Cosmic Portfolio**
 
   [![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-seven-murex-99.vercel.app/)
   [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anshjaiswal2911-tech)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ansh-jaiswal-4bb5243a2/)
-  [![LeetCode](https://img.shields.io/badge/LeetCode-88_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/anshjaiswal2911/)
+  [![LeetCode](https://img.shields.io/badge/LeetCode-Live_Sync-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/anshjaiswal2911/)
   [![X / Twitter](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AnshJaiswa62344)
 
   ---
 
   <p align="center">
-    A production-grade, full-stack personal engineering portfolio showcasing real-world full-stack applications, interactive UI/UX animations, and scalable backend pipelines.
+    A production-grade personal engineering portfolio built by <b>Ansh Jaiswal</b> — connecting data, AI/ML workflows, APIs, and interactive interfaces with live-synced LeetCode metrics, a custom circular cosmic cursor, and a Supabase + EmailJS contact pipeline.
   </p>
 
   [![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
@@ -29,71 +29,70 @@
 
 ## 🌟 Executive Summary
 
-This portfolio represents a blend of **creative frontend engineering** and **scalable backend architecture**. Rather than relying on static templates, every component—from the custom HTML5 Canvas particle system to the bidirectional infinite skills marquee and sticky scroll-stacked project showcase—is engineered from scratch for **sub-50ms performance**, seamless touch responsiveness, and zero layout shift.
+This portfolio blends **creative frontend engineering**, **applied AI/ML tooling**, and **live developer telemetry**. Rather than relying on static templates, every layer—from the HTML5 Canvas cosmic starfield and zero-lag circular cursor to the live-synced LeetCode GraphQL pipeline and sticky scroll-stacked project cards—is built for **instant initial load** (no blocking splash popup), smooth 60/120fps motion, and mobile responsiveness.
 
 ---
 
 ## ✨ Key Architectural Highlights
 
 ### 🎨 1. Dynamic UI & Creative Engineering
-- **🌌 HTML5 Cosmic Canvas Stars**: Custom particle engine with real-time twinkling, physics drift, and ambient glow effects rendered via `requestAnimationFrame`.
-- **🔤 Dynamic Role Typing Engine**: Smooth character-by-character typewriter loop showcasing engineering specializations.
-- **♾️ Bidirectional Infinite Skills Marquee**: Scroll-direction-aware infinite sliding marquee (moves right-to-left on scroll down, left-to-right on scroll up).
-- **🃏 Sticky Scroll-Stacked Project Cards**: Sticky stacking showcase using Framer Motion `useScroll` and `useTransform` with live browser mockup frames and one-click demo links.
-- **⏱️ Dual-Mode Career Timeline**: Horizontal milestone timeline for desktop screens and adaptive vertical timeline for mobile devices.
+- **🎯 Circular Cosmic Precision Cursor**: Zero-lag `requestAnimationFrame` circular inner core, trailing rotating orbital dashed ring, stardust particle trail, and circular click ripples (`CustomUser.jsx`), automatically disabled on touch/reduced-motion devices.
+- **🔤 DynaPuff Display Typography**: Styled across headings and body copy using Google Fonts **DynaPuff** (`wdth: 100`) paired with crisp monospace accents for technical metrics.
+- **🌌 HTML5 Cosmic Canvas Stars**: Custom particle engine with real-time twinkling, drift, and ambient glow rendered via `requestAnimationFrame`.
+- **⌨️ Dynamic Role Typing Engine**: Character-by-character typewriter cycling through `Full-Stack Builder`, `AI / ML Learner`, and `Software Engineer`.
+- **♾️ Bidirectional Infinite Skills Marquee**: Scroll-direction-aware infinite marquee showcasing Full-Stack, AI/ML (`Python`, `TypeScript`, `FastAPI`, `scikit-learn`, `Pandas`, `NumPy`, `TensorFlow`, `Gemini AI`), and Cloud/DB tools.
+- **🃏 Sticky Scroll-Stacked Project Cards**: Framer Motion `useScroll` and `useTransform` showcase with browser mockup previews and live deployment links.
+- **⏱️ Dual-Mode Career Timeline**: Horizontal milestone timeline on desktop and adaptive vertical timeline on mobile (`CodeAlpha`, `Yuva Intern`, `Microsoft MLSA`, `GeeksforGeeks Campus Mantri`).
 
-### ⚡ 2. Dual-Sync Backend & Communication Pipeline
-- **🗄️ Supabase PostgreSQL Integration**: Every contact submission is securely validated and inserted into the `inquiries` PostgreSQL table in real time.
-- **📧 Automated EmailJS Notification**: Instant formatted inquiry notification dispatched directly to the engineer's inbox with categorized service and budget data.
-- **🛡️ Row-Level Security (RLS)**: Fine-grained security policies on PostgreSQL tables for authenticated & anonymous endpoints.
+### 📊 2. Live Auto-Updating LeetCode Integration
+- **⚡ Serverless GraphQL Endpoint (`/api/leetcode`)**: Vercel serverless function (`api/leetcode.js`) + Vite dev middleware querying `https://leetcode.com/graphql` for real-time stats of `anshjaiswal2911` with automatic API fallback.
+- **🔄 Auto-Sync & Resilient Client Hook**: `useLeetCodeStats` caches the latest stats in `localStorage`, auto-refreshes every **5 minutes** and on tab focus, falls back gracefully to CORS-enabled public LeetCode proxies when statically hosted, and shares live solved counts with both the **LeetCode Showcase** and **About** sections.
+- **🗓️ Real 24-Week Activity Heatmap & AC Feed**: Renders actual submission calendar timestamps with per-day tooltips, acceptance rate, Easy/Medium/Hard concentric rings, streak stats, and clickable recent accepted submissions.
 
-### 🚀 3. Performance & Asset Optimization (98.2% Reduction)
-- **Modern WebP Pipeline**: All heavy artwork (`Astra`, `Avator`, `Logo`, Project screenshots) converted to optimized `.webp`, slashing total asset payload from **~8.5 MB down to ~157 KB**.
-- **Non-blocking Async Decoding**: `loading="lazy"` and `decoding="async"` applied across all image nodes to eliminate main-thread blocking.
-- **Mobile Touch Optimization**: 16px iOS auto-zoom prevention, touch target ergonomics, and hardware-accelerated CSS animations.
+### ⚡ 3. Dual-Sync Contact Pipeline & Asset Optimization
+- **🗄️ Supabase PostgreSQL + EmailJS**: Validated contact form submissions insert into the `inquiries` PostgreSQL table (protected by RLS) while dispatching formatted EmailJS notifications.
+- **🚀 WebP Asset Pipeline**: Artwork and project previews optimized to `.webp` with `loading="lazy"` and `decoding="async"`, alongside an updated downloadable [`Resume.pdf`](public/Resume.pdf).
 
 ---
 
 ## 📂 Project Architecture
 
 ```plaintext
-my-project/
+My-Portfolio/
+├── api/
+│   └── leetcode.js               # Vercel serverless LeetCode GraphQL & fallback endpoint
 ├── public/
-│   └── Resume.pdf                # Downloadable Engineer Resume
+│   ├── Resume.pdf                # Updated downloadable Ansh Jaiswal Resume (PDF)
+│   └── case-study.html           # Standalone printable engineering case study
 ├── src/
-│   ├── assets/                   # Optimized WebP assets & vector icons
-│   │   ├── Astra.webp            # Floating Cosmic Astronaut
-│   │   ├── avator.webp           # Hero Avatar Artwork
-│   │   ├── truva.webp            # TRUVA Metrology AI Screenshot
-│   │   ├── collabnest.webp       # CollabNest Screenshot
-│   │   ├── gramvoice.webp        # GramVoice AI Screenshot
-│   │   ├── taskflow.webp         # TaskFlow Pro Screenshot
-│   │   ├── Logo.webp             # Vector Brand Mark
-│   │   └── P.webp                # Profile Avatar
-│   ├── components/               # Reusable Modular UI Components
-│   │   ├── CustomUser.jsx        # Ambient Glow Cursor (Desktop only)
-│   │   ├── Navbar.jsx            # Glassmorphic Sticky Header
-│   │   ├── overlaymenue.jsx      # Fullscreen Circular Radial Menu
-│   │   ├── introanimation.jsx    # Multi-language Greeting Intro
-│   │   └── particlebackground.jsx# Background Canvas Starfield
+│   ├── assets/                   # Optimized WebP artwork & project screenshots
+│   ├── components/               # Modular UI & animation components
+│   │   ├── CustomUser.jsx        # Circular orbital cursor, stardust trail & click ripples
+│   │   ├── Navbar.jsx            # Glassmorphic sticky navigation header
+│   │   ├── overlaymenue.jsx      # Fullscreen radial navigation menu
+│   │   └── particlebackground.jsx# HTML5 Canvas starfield background
+│   ├── hooks/
+│   │   └── useLeetCodeStats.js   # Shared auto-polling & focus-revalidating LeetCode hook
 │   ├── lib/
-│   │   └── supabase.js           # Supabase PostgreSQL Client Configuration
-│   ├── sections/                 # Main Single-Page Application Sections
-│   │   ├── home.jsx              # Hero Section & Action CTAs
-│   │   ├── about.jsx             # Bio, Metrics, Education & Experience
-│   │   ├── leetcode.jsx          # LeetCode DSA Metrics & Terminal Showcase
-│   │   ├── skills.jsx            # Infinite Directional Skills Marquee
-│   │   ├── project.jsx           # Sticky Stacked Project Showcase
-│   │   ├── experience.jsx        # Interactive Milestone Timeline
-│   │   ├── testimonial.jsx       # Glassmorphism Endorsements Grid
-│   │   ├── contact.jsx           # Dual-Sync Contact Form & Astronaut Art
-│   │   └── footer.jsx            # Social Channels, Quote & Copyright
-│   ├── App.jsx                   # Master Application Layout
-│   ├── index.css                 # Tailwind CSS v4 & Global Directives
-│   └── main.jsx                  # React 19 Root Entry Point
-├── .env.example                  # Environment Variables Template
-├── package.json                  # Dependencies & Scripts
-├── vite.config.js                # Vite Bundler Configuration
+│   │   ├── leetcode.js           # GraphQL/REST normalizer, heatmap builder & fallback data
+│   │   └── supabase.js           # Supabase PostgreSQL client configuration
+│   ├── sections/                 # Portfolio sections
+│   │   ├── home.jsx              # Hero section, AI/ML & Full-Stack roles, Resume CTA
+│   │   ├── about.jsx             # Bio, live LeetCode badge, education & community roles
+│   │   ├── leetcode.jsx          # Live-synced LeetCode metrics, rings, heatmap & AC feed
+│   │   ├── skills.jsx            # Infinite directional Full-Stack & AI/ML marquee
+│   │   ├── project.jsx           # Sticky stacked project showcase
+│   │   ├── experience.jsx        # Interactive career timeline (CodeAlpha, Yuva, MLSA, GfG)
+│   │   ├── testimonial.jsx       # Endorsements grid
+│   │   ├── contact.jsx           # Supabase + EmailJS contact form
+│   │   └── footer.jsx            # Social links & copyright
+│   ├── App.jsx                   # Instant-load master application layout
+│   ├── index.css                 # Tailwind CSS v4, DynaPuff typography & cursor utilities
+│   └── main.jsx                  # React 19 entry point
+├── .env.example                  # Environment variables template
+├── index.html                    # Root HTML with DynaPuff Google Font & updated title
+├── package.json                  # Dependencies & scripts
+├── vite.config.js                # Vite config with local /api/leetcode dev middleware
 └── README.md                     # Documentation
 ```
 
@@ -114,19 +113,16 @@ my-project/
 
 | Domain | Tools & Technologies |
 | :--- | :--- |
-| **Frontend** | React 19, JavaScript (ESNext), HTML5 Canvas, JSX |
-| **Styling & Design** | Tailwind CSS v4, Glassmorphism, CSS Modules, Responsive Design |
-| **Animation Engine** | Framer Motion (Scroll Transform, Spring Physics, Layout Animations) |
-| **Database** | Supabase, PostgreSQL, Row Level Security (RLS) |
-| **Email & Communications** | EmailJS Browser SDK, REST API |
+| **Frontend & Typography** | React 19, JavaScript (ESNext), HTML5 Canvas, Google Fonts (`DynaPuff`) |
+| **Styling & Motion** | Tailwind CSS v4, Glassmorphism, Framer Motion (`useScroll`, `useTransform`) |
+| **Live Data & Serverless** | Vercel Serverless Functions (`/api/leetcode`), LeetCode GraphQL API, Vite Middleware |
+| **Database & Messaging** | Supabase PostgreSQL (RLS), EmailJS Browser SDK |
 | **Build & Tooling** | Vite 8, ESLint, Node.js, Sharp |
-| **Hosting & CI/CD** | Vercel Global Edge Network, GitHub Actions |
+| **Hosting** | Vercel Edge Network |
 
 ---
 
 ## ⚙️ Getting Started Locally
-
-To run this project on your local machine:
 
 ### 1. Clone the repository
 ```bash
@@ -140,7 +136,7 @@ npm install
 ```
 
 ### 3. Setup Environment Variables
-Create a `.env` file in the root directory and add your credentials:
+Create a `.env` file in the root directory:
 ```env
 # EmailJS Configuration
 VITE_SERVICE_ID=your_emailjs_service_id
@@ -156,21 +152,22 @@ VITE_SUPABASE_ANON_KEY=your_supabase_anon_public_key
 ```bash
 npm run dev
 ```
-Open **`http://localhost:5173`** in your browser to view the application.
+Open **`http://localhost:5173`** in your browser (note: `/api/leetcode` runs automatically via Vite's local middleware).
 
 ---
 
 ## 👨‍💻 About the Author
 
-**Ansh Jaiswal** — *Computer Engineering Student & Full-Stack Developer*
+**Ansh Jaiswal** — *B.Tech Computer Engineering Student · Full-Stack Builder & AI/ML Learner*
 
 - 🌐 **Live Portfolio**: [my-portfolio-seven-murex-99.vercel.app](https://my-portfolio-seven-murex-99.vercel.app/)
 - 💼 **LinkedIn**: [linkedin.com/in/ansh-jaiswal-4bb5243a2](https://www.linkedin.com/in/ansh-jaiswal-4bb5243a2/)
 - 🐙 **GitHub**: [github.com/anshjaiswal2911-tech](https://github.com/anshjaiswal2911-tech)
+- 💻 **LeetCode**: [leetcode.com/u/anshjaiswal2911](https://leetcode.com/u/anshjaiswal2911/)
 - 🐦 **X (Twitter)**: [@AnshJaiswa62344](https://x.com/AnshJaiswa62344)
 
 ---
 
 <div align="center">
-  <sub>Designed & Developed with ❤️ by <b>Ansh Jaiswal</b> • © 2026 All Rights Reserved</sub>
+  <sub>Designed & Built by <b>Ansh Jaiswal</b> • © 2026 All Rights Reserved</sub>
 </div>
