@@ -204,6 +204,8 @@ function normalizeAlfaResponse(profile, calendar, acData, username) {
     profileUrl: `https://leetcode.com/u/${username}/`,
     rank: Number(profile?.ranking) || FALLBACK_LEETCODE_DATA.rank,
     totalSolved: totalSolved || FALLBACK_LEETCODE_DATA.totalSolved,
+    primaryLanguageSolved: totalSolved || FALLBACK_LEETCODE_DATA.primaryLanguageSolved,
+    languages: [{ languageName: "Java", problemsSolved: totalSolved || FALLBACK_LEETCODE_DATA.totalSolved }],
     submissionsPastYear: submissionsPastYear || FALLBACK_LEETCODE_DATA.submissionsPastYear,
     totalActiveDays: Number(calendar?.totalActiveDays) || FALLBACK_LEETCODE_DATA.totalActiveDays,
     maxStreak: Number(calendar?.streak) || FALLBACK_LEETCODE_DATA.maxStreak,
@@ -266,6 +268,8 @@ export async function fetchClientFallbackStats(username = LEETCODE_USERNAME) {
     username,
     rank: Number(d.ranking) || FALLBACK_LEETCODE_DATA.rank,
     totalSolved: Number(d.totalSolved) || FALLBACK_LEETCODE_DATA.totalSolved,
+    primaryLanguageSolved: Number(d.totalSolved) || FALLBACK_LEETCODE_DATA.primaryLanguageSolved,
+    languages: [{ languageName: "Java", problemsSolved: Number(d.totalSolved) || FALLBACK_LEETCODE_DATA.totalSolved }],
     totalQuestions: Number(d.totalQuestions) || FALLBACK_LEETCODE_DATA.totalQuestions,
     acceptanceRate: Number(d.acceptanceRate) || FALLBACK_LEETCODE_DATA.acceptanceRate,
     submissionsPastYear:
